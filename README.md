@@ -34,7 +34,7 @@ All copy comes from the business's own Instagram profile and posts: phone 0530 4
 ## Reel photos
 
 `img/proje/gardirop` and `mutfak` are crops of the business's own Instagram posts. `tv-unitesi`, `yatak-odasi`,
-`koltuk`, `vestiyer` and `tasima` are generated stand-ins (prompts in `GEMINI.md`): replace them with the
+`koltuk`, `vestiyer`, `koliler` and `tasima` are generated stand-ins (prompts in `GEMINI.md`): replace them with the
 owner's real photos (same file names, 900 × 1000 webp) before going live.
 
 ## Security
