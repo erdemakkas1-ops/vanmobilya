@@ -20,3 +20,10 @@ Edits: (2) "Remove all furniture; leave the room empty and add flat-pack boxes, 
 
 Then write the originals to `gemini/` and run `python3 tools/keyframes.py`. Its `PHONE` table aligns the
 9:16 frames on a reference landmark; re-measure it for new pictures.
+
+## Reel photos (img/proje)
+
+4:5, 2K, photorealistic, no people, no text, no logos, natural light: TV unit wall with LED panel and gold
+handles; cream bedroom set with upholstered bed and six-door wardrobe; beige three-seat sofa with two
+armchairs and a marble coffee table; walk-in wardrobe in light oak with LED strips; disassembled furniture
+panels wrapped in a moving blanket in a hallway. Do not include brand logos on cartons.
